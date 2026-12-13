@@ -1,0 +1,23 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Node (se adotado)
+node_modules/
+dist/
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Artefatos locais
+*.log
+reports/
