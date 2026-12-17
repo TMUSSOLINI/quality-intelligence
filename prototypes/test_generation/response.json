@@ -1,0 +1,114 @@
+{
+  "cenarios": [
+    {
+      "id": "CT01",
+      "titulo": "CT01 - Validar transferência com valor dentro do intervalo permitido e saldo suficiente",
+      "tipo": "positivo",
+      "dados_entrada": {
+        "valor_transferencia": 2500.0,
+        "saldo_disponivel": 3000.0
+      },
+      "resultado_esperado": "Transferência permitida"
+    },
+    {
+      "id": "CT02",
+      "titulo": "CT02 - Validar transferência com valor imediatamente abaixo do limite mínimo",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 9.99,
+        "saldo_disponivel": 6000.0
+      },
+      "resultado_esperado": "Transferência não permitida por possuir valor inferior a R$ 10,00"
+    },
+    {
+      "id": "CT03",
+      "titulo": "CT03 - Validar transferência com valor igual ao limite mínimo",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 10.0,
+        "saldo_disponivel": 6000.0
+      },
+      "resultado_esperado": "Transferência permitida"
+    },
+    {
+      "id": "CT04",
+      "titulo": "CT04 - Validar transferência com valor imediatamente acima do limite mínimo",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 10.01,
+        "saldo_disponivel": 6000.0
+      },
+      "resultado_esperado": "Transferência permitida"
+    },
+    {
+      "id": "CT05",
+      "titulo": "CT05 - Validar transferência com valor imediatamente abaixo do limite máximo",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 4999.99,
+        "saldo_disponivel": 6000.0
+      },
+      "resultado_esperado": "Transferência permitida"
+    },
+    {
+      "id": "CT06",
+      "titulo": "CT06 - Validar transferência com valor igual ao limite máximo",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 5000.0,
+        "saldo_disponivel": 6000.0
+      },
+      "resultado_esperado": "Transferência permitida"
+    },
+    {
+      "id": "CT07",
+      "titulo": "CT07 - Validar transferência com valor imediatamente acima do limite máximo",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 5000.01,
+        "saldo_disponivel": 6000.0
+      },
+      "resultado_esperado": "Transferência não permitida por possuir valor superior a R$ 5.000,00"
+    },
+    {
+      "id": "CT08",
+      "titulo": "CT08 - Validar transferência com valor permitido e saldo insuficiente",
+      "tipo": "negativo",
+      "dados_entrada": {
+        "valor_transferencia": 1000.0,
+        "saldo_disponivel": 500.0
+      },
+      "resultado_esperado": "Transferência não permitida por saldo insuficiente"
+    },
+    {
+      "id": "CT09",
+      "titulo": "CT09 - Validar transferência com saldo um centavo inferior ao valor solicitado",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 1000.0,
+        "saldo_disponivel": 999.99
+      },
+      "resultado_esperado": "Transferência não permitida por saldo insuficiente"
+    },
+    {
+      "id": "CT10",
+      "titulo": "CT10 - Validar transferência com saldo igual ao valor solicitado",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 1000.0,
+        "saldo_disponivel": 1000.0
+      },
+      "resultado_esperado": "Transferência permitida"
+    },
+    {
+      "id": "CT11",
+      "titulo": "CT11 - Validar transferência com saldo um centavo superior ao valor solicitado",
+      "tipo": "limite",
+      "dados_entrada": {
+        "valor_transferencia": 1000.0,
+        "saldo_disponivel": 1000.01
+      },
+      "resultado_esperado": "Transferência permitida"
+    }
+  ]
+}

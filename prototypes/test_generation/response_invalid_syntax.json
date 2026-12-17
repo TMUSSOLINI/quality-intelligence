@@ -1,0 +1,14 @@
+{
+  "cenarios": [
+    {
+      "id": "CT01"
+      "titulo": "Validar transferência com saldo suficiente",
+      "tipo": "positivo",
+      "dados_entrada": {
+        "valor_transferencia": 2500.00,
+        "saldo_disponivel": 3000.00
+      },
+      "resultado_esperado": "Transferência permitida"
+    }
+  ]
+}

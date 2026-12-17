@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Quality Intelligence - Test Generation",
+  "description": "Contrato de validação dos cenários de testes gerados pela inteligência artificial.",
+  "type": "object",
+  "properties": {
+    "cenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "titulo": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string",
+            "enum": ["positivo", "negativo", "limite"]
+          },
+          "dados_entrada": {
+            "type": "object"
+          },
+          "resultado_esperado": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "titulo",
+          "tipo",
+          "dados_entrada",
+          "resultado_esperado"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["cenarios"],
+  "additionalProperties": false
+}
